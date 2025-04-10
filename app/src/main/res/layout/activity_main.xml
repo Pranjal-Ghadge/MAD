@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#FFEBCD">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Indian Culture and Traditions"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:gravity="center"
+        android:paddingBottom="20dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="3"
+        android:padding="10dp"
+        android:rowOrderPreserved="true">
+
+        <!-- Festival Cards with Borders and Text Labels -->
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center">
+            <ImageView
+                android:id="@+id/diwali"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/border"
+                android:scaleType="fitCenter"
+                android:src="@drawable/diwali"
+                android:contentDescription="Diwali" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diwali"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:gravity="center"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center">
+            <ImageView
+                android:id="@+id/holi"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/border"
+                android:scaleType="fitCenter"
+                android:src="@drawable/holi"
+                android:contentDescription="Holi" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Holi"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:gravity="center"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center">
+            <ImageView
+                android:id="@+id/navratri"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/border"
+                android:scaleType="fitCenter"
+                android:src="@drawable/navratri"
+                android:contentDescription="Navratri" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Navratri"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:gravity="center"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center">
+            <ImageView
+                android:id="@+id/eid"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/border"
+                android:scaleType="fitCenter"
+                android:src="@drawable/eid"
+                android:contentDescription="Eid" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eid"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:gravity="center"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center">
+            <ImageView
+                android:id="@+id/christmas"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/border"
+                android:scaleType="fitCenter"
+                android:src="@drawable/christmas"
+                android:contentDescription="Christmas" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Christmas"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:gravity="center"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center">
+            <ImageView
+                android:id="@+id/pongal"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/border"
+                android:scaleType="fitCenter"
+                android:src="@drawable/pongal"
+                android:contentDescription="Pongal" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pongal"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:gravity="center"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+    </GridLayout>
+</LinearLayout>
